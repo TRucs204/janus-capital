@@ -1,0 +1,96 @@
+@font-face {
+  font-family: "Averta";
+  src: url("../fonts/Averta-Regular.woff2") format("woff2"),
+    url("../fonts/Averta-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Averta";
+  src: url("../fonts/Averta-Bold.woff2") format("woff2"),
+    url("../fonts/Averta-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Averta";
+  src: url("../fonts/Averta-Light.woff2") format("woff2"),
+    url("../fonts/Averta-Light.woff2") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Averta";
+  src: url("../fonts/Averta-Black.woff2") format("woff2"),
+    url("../fonts/Averta-Black.woff2") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+$f-body: "Averta";
+
+.f-title {
+  font-family: $f-body;
+  font-weight: bold;
+}
+//
+
+* {
+  --fs13: 13px;
+  --fs16: 16px;
+  --fs20: 20px;
+  --fs32: 32px;
+}
+
+.fs-13 {
+  font-size: var(--fs13);
+}
+.fs-16 {
+  font-size: var(--fs16);
+}
+.fs-20 {
+  font-size: var(--fs20);
+}
+.fs-32 {
+  font-size: var(--fs32);
+}
+
+@media (max-width: 777px) {
+  * {
+    --fs13: 13px;
+    --fs16: 14px;
+    --fs20: 18px;
+    --fs32: 26px;
+  }
+}
+
+//
+
+$cl-Gunmetal: #1f293c;
+$cl-orange: #ed8f39;
+$Rich-Black: #0b162e;
+$Pale-Yellow: #ffffb9;
+$cl-white: #fff;
+//
+.cl-Gunmetal {
+  color: $cl-Gunmetal;
+}
+.cl-orange {
+  color: $cl-orange;
+}
+.cl-Rich-Black {
+  color: $Rich-Black;
+}
+.cl-Pale-Yellow {
+  color: $Pale-Yellow;
+}
+.cl-white {
+  color: #fff;
+}
